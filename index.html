@@ -1,47 +1,71 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema Web - Ingreso</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css">
-</head>
-<body>
-  <div class="contenedor">
-    <div class="tabs">
-      <button class="tab activo" data-tab="login">Iniciar Sesión</button>
-      <button class="tab" data-tab="registro">Registrarse</button>
-    </div>
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>TRABAJO 02</title>
+   
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link rel="stylesheet" href="Recursos/estilos.css" type="text/css"/>
+  </head>
+  
+  <body>
+    
+	
+      <!-- header (Rectangle) -->
+        <div id="header" class="">
+            <img id="Espe_img" class="" src="./img/logo_ESPE.png" style="position:absolute;left:350px;top:40px;width:500px;height:89px;">
+			
+        </div>
+    
 
-    <!-- LOGIN -->
-    <form id="login" class="formulario visible">
-      <h2>Bienvenido</h2>
-      <label>Usuario:</label>
-      <input type="text" required>
-      <label>Contraseña:</label>
-      <input type="password" required>
-      <button type="submit">Entrar</button>
-    </form>
+      <!-- navBar (Rectangle) -->
+      <div id="navBar" class="Texto">
+		<table align="center" border="0">
+		  <tr>
+		   	  <td> <a href="FormRegistro.html">Formulario Registro</a> </td>
+				<td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td> 
+			  <td> <a href="FormProducto.html">Formulario Producto</a> </td> 
+				
+				
+	         <!-- <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td> -->
+				<!-- <td> <a href="./Matriculas/index.html" target="_blank">Matriculas</a> </td> -->
+			<!-- <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>   -->
+         </tr>
+        </table>
+	  </div>
+      
 
-    <!-- REGISTRO -->
-    <form id="registro" class="formulario">
-      <h2>Nuevo Registro</h2>
-      <label>Nombre:</label>
-      <input type="text" required>
-      <label>Correo:</label>
-      <input type="email" required>
-      <label>Teléfono:</label>
-      <input type="text" required>
-      <button type="submit">Crear cuenta</button>
-    </form>
+      <!-- leftMenu (Rectangle) -->
+         <div id="leftMenu" class="">
+		    <a href="FormLogin.html" class="Boton">LOGIN</a><br><br>
+			<!-- <a href="./Matriculas/index.html" class="Boton" target="_blank">MATRICULA</a>          -->
+         </div>
 
-    <div class="enlaces">
-      <a href="registro_envio.html">Formulario de envío</a> |
-      <a href="contacto.html" target="_blank">Contacto</a>
-    </div>
-  </div>
 
-  <script src="js/app.js"></script>
-</body>
+      <!-- content (Rectangle) -->
+         <div id="content" class="Texto" data-label="content">
+              <h2>Aplicación de Tecnologías WEB</h2>
+			  
+			  <p>Estudiante: ____________</p>
+              <p>NRC: ______</p>
+			  <p>Fecha: ..........</p>
+		     
+         </div>
+
+      <!-- rightMenu (Rectangle) -->
+         <div id="rightMenu" class="">
+           <iframe width="390" height="290" src="https://www.youtube.com/embed/puON6ogtzz0" frameborder="1" allowfullscreen></iframe>
+		   <!-- <iframe width="390" height="290" src="https://www.youtube.com/embed/_LqBlEJcBSw" title="YouTube video player" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+         </div>
+
+
+      <!-- footer (Rectangle) -->
+         <div id="footer" class="Texto">
+        
+             <a href="FormContacto.html" target="_blank">Contacto</a>
+			 <!-- <a href="./Solucion/Parte_III/FormContacto.html" target="_blank">Contacto</a> -->
+
+         </div>
+
+	
+  </body>
 </html>
