@@ -37,7 +37,7 @@ input{
 input[type=submit]{
   background: linear-gradient(#FFDA63, #FFB940);
   border:0;
-  color: brown;
+  color: rgb(0, 0, 0);
   opacity: 0.8;
   cursor: pointer;
   border-radius: 20px;
