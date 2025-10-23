@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/validar.js"></script>
+</head>
+<body>
+  <section class="contenedor-contacto">
+    <h2>Contáctanos</h2>
+    <form name="FormContacto" onsubmit="return validarDatos();">
+      <label>Correo electrónico:</label>
+      <input type="text" id="correo" placeholder="usuario@mail.com" required>
+
+      <label>Teléfono:</label>
+      <input type="text" id="telefono" placeholder="Ej: 0999999999" required>
+
+      <button type="button" id="btnEnviar" onclick="enviarFormulario(this)">Enviar</button>
+    </form>
+  </section>
+</body>
+</html>

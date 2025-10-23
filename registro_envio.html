@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Envío</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>
+    function alternarFormulario(tipo) {
+      const confidencial = document.getElementById('confidencial');
+      const boton = document.getElementById('enviar');
+
+      if (tipo === 'propietario') {
+        confidencial.style.display = 'none';
+        boton.disabled = false;
+      } else {
+        confidencial.style.display = 'block';
+        boton.disabled = true;
+      }
+    }
+  </script>
+</head>
+<body>
+  <section class="contenedor-envio">
+    <h2>Dirección de Envío</h2>
+    <form>
+      <label>Calle principal:</label>
+      <input type="text" required>
+
+      <label>Transversal:</label>
+      <input type="text" required>
+
+      <div class="radios">
+        <label><input type="radio" name="entrega" onclick="alternarFormulario('propietario')"> Entrega al propietario</label>
+        <label><input type="radio" name="entrega" onclick="alternarFormulario('tercero')"> Entrega a un tercero</label>
+      </div>
+
+      <label>Cantón:</label>
+      <select>
+        <optgroup label="PICHINCHA">
+          <option>Quito</option>
+          <option>Rumiñahui</option>
+        </optgroup>
+        <optgroup label="GUAYAS">
+          <option>Guayaquil</option>
+          <option>Salinas</option>
+        </optgroup>
+      </select>
+
+      <button type="submit" id="enviar" disabled>Enviar datos</button>
+
+      <div id="confidencial" class="confidencial" style="display:none;">
+        <h3>Información Confidencial</h3>
+        <label>Código postal:</label>
+        <input type="password" required>
+        <label>Referencia:</label>
+        <textarea rows="3" required></textarea>
+        <button type="submit">Guardar</button>
+      </div>
+    </form>
+  </section>
+</body>
+</html>

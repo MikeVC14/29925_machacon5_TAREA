@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Web - Ingreso</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <div class="contenedor">
+    <div class="tabs">
+      <button class="tab activo" data-tab="login">Iniciar Sesión</button>
+      <button class="tab" data-tab="registro">Registrarse</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form id="login" class="formulario visible">
+      <h2>Bienvenido</h2>
+      <label>Usuario:</label>
+      <input type="text" required>
+      <label>Contraseña:</label>
+      <input type="password" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <!-- REGISTRO -->
+    <form id="registro" class="formulario">
+      <h2>Nuevo Registro</h2>
+      <label>Nombre:</label>
+      <input type="text" required>
+      <label>Correo:</label>
+      <input type="email" required>
+      <label>Teléfono:</label>
+      <input type="text" required>
+      <button type="submit">Crear cuenta</button>
+    </form>
+
+    <div class="enlaces">
+      <a href="registro_envio.html">Formulario de envío</a> |
+      <a href="contacto.html" target="_blank">Contacto</a>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
